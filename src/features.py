@@ -78,7 +78,7 @@ AXIS_COLS = ['lin_ax', 'lin_ay', 'lin_az', 'gx', 'gy', 'gz']
 ACC_COLS = ['acc_x', 'acc_y', 'acc_z']
 
 # Default thresholds for event features (tuned to the sensor noise floors
-# observed in the ML4QS dataset). They can be overridden per call if needed.
+# observed in the dataset). They can be overridden per call if needed.
 EVENT_THRESHOLDS = {
     'linacc_mag': (0.05, 0.5),   # m/s^2: quiet, active
     'gyro_mag':   (0.01, 0.1),   # rad/s: quiet, active
