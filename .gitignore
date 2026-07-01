@@ -1,0 +1,26 @@
+# Data - do not push participant data
+data/raw/
+data/interim/
+data/processed/
+data/reports/
+
+# Large generated files
+*.csv
+*.xlsx
+*.npz
+*.parquet
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+.env/
+
+# System
+.DS_Store
+Thumbs.db
